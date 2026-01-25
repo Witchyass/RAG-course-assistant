@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 <p align="center"><img src="images/rag_banner.png" alt="RAG-Powered AI Course Assistant banner" width="100%"></p>
 
 # RAG-Powered AI Course Assistant
@@ -90,7 +89,3 @@ Yasmin Sebei — Computer Engineering Student
 - ChromaDB Docs
 - Docling by IBM
 - Streamlit Docs
-=======
-# RAG-course-assistant
-AI Course Assistant using LangChain, Gemini, ChromaDB, Streamlit, and Docling (RAG pipeline)
->>>>>>> b5f976617ed225dec9d3203d848dfe25a4501d02
